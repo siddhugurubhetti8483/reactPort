@@ -1,0 +1,62 @@
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer {
+  background: var(--card-bg);
+  padding: 28px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: var(--text-color);
+  margin-bottom: 0;
+}
+
+.footer-top-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 14px;
+  background: var(--primary-color);
+  border-radius: 10px;
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.footer-top-btn a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.footer-top-btn i {
+  font-size: 1.4rem;
+  color: #ffffff;
+}
+
+.footer-top-btn:hover {
+  box-shadow: 0 0 14px var(--primary-color);
+  transform: translateY(-3px);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 576px) {
+  footer .container {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .footer-top-btn {
+    order: 2;
+  }
+}

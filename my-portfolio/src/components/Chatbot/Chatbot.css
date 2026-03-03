@@ -1,0 +1,203 @@
+/* ============================================================
+   CHATBOT
+   ============================================================ */
+
+/* ---- Toggle Button ---- */
+.chatbot-toggle {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 200;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: #ffffff;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-family);
+  transition: var(--transition);
+  animation: pulse 2s infinite;
+}
+
+.chatbot-toggle:hover {
+  background: var(--secondary-color);
+  transform: scale(1.1);
+  animation: none;
+}
+
+/* ---- Window ---- */
+.chatbot-window {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  z-index: 200;
+  width: 340px;
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  transform: translateY(calc(100% + 120px));
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 0.35s ease,
+    opacity 0.35s ease;
+}
+
+.chatbot-window.open {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* ---- Header ---- */
+.chatbot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--primary-color);
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.chatbot-header h3 {
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 0;
+}
+
+.chatbot-close {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  line-height: 1;
+  transition: opacity 0.2s;
+}
+
+.chatbot-close:hover {
+  opacity: 0.75;
+}
+
+/* ---- Messages ---- */
+.chatbot-messages {
+  padding: 14px;
+  height: 210px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-message {
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  max-width: 85%;
+  line-height: 1.5;
+}
+
+.chat-message.bot {
+  background: rgba(108, 99, 255, 0.1);
+  color: var(--text-color);
+  align-self: flex-start;
+  border-radius: 10px 10px 10px 0;
+}
+
+.chat-message.user {
+  background: var(--primary-color);
+  color: #ffffff;
+  align-self: flex-end;
+  border-radius: 10px 10px 0 10px;
+}
+
+/* ---- Input ---- */
+.chatbot-input-row {
+  display: flex;
+  /* border-top: 1px solid rgb(228, 225, 225); */
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.chatbot-input-row input {
+  flex: 1;
+  padding: 11px 14px;
+  border: none;
+  outline: none;
+  /* background: var(--card-bg); */
+  color: var(--card-bg);
+  font-family: var(--font-family);
+  font-size: 0.9rem;
+  border-radius: 0 0 0 var(--border-radius);
+}
+
+.chatbot-input-row button {
+  padding: 11px 16px;
+  background: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 0 0 var(--border-radius) 0;
+  transition: background 0.2s;
+}
+
+.chatbot-input-row button:hover {
+  background: var(--secondary-color);
+}
+
+/* ---- Fixed Resume Button ---- */
+.fixed-resume-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 100px;
+  z-index: 200;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  animation: pulse 2.5s infinite;
+}
+
+.fixed-resume-btn:hover {
+  background: var(--secondary-color);
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 576px) {
+  .chatbot-window {
+    /* width: 300px; */
+    width: calc(100vw - 30px);
+    right: 15px;
+    bottom: 85px;
+  }
+
+  .chatbot-toggle {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 1.1rem;
+  }
+
+  .fixed-resume-btn {
+    bottom: 20px;
+    right: 82px;
+    width: 50px;
+    height: 50px;
+  }
+}

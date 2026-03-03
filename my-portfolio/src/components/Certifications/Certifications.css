@@ -1,0 +1,89 @@
+/* ============================================================
+   CERTIFICATIONS SECTION
+   ============================================================ */
+
+.certifications {
+  background: var(--bg-color);
+  padding: 60px 0;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.certification-card {
+  text-align: center;
+  padding: 35px 25px;
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.certification-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cert-award-icon {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 18px;
+  display: block;
+}
+
+.certification-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.certification-card p {
+  font-size: 0.9rem;
+  color: var(--text-color);
+  margin-bottom: 5px;
+}
+
+/* Tooltip link */
+.cert-link {
+  position: relative;
+  display: inline-block;
+  margin-top: 14px;
+}
+
+.cert-link i {
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  transition: var(--transition);
+}
+
+.cert-link:hover i {
+  color: var(--secondary-color);
+  transform: scale(1.15);
+}
+
+.cert-link .tooltiptext {
+  visibility: hidden;
+  opacity: 0;
+  width: 90px;
+  background: var(--bg-color);
+  color: var(--primary-color);
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px;
+  font-size: 0.78rem;
+  border: 1px solid rgba(108, 99, 255, 0.25);
+
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.cert-link:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
